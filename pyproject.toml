@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fmcsa-carrier-check"
+version = "0.1.0"
+description = "Free FMCSA carrier lookup by USDOT, MC number or name from the command line. No API key, no dependencies."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+keywords = ["fmcsa", "usdot", "mc number", "carrier vetting", "trucking", "freight"]
+classifiers = ["License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3", "Topic :: Internet"]
+
+[project.urls]
+Homepage = "https://carrierwatch.judestrahm.workers.dev"
+Source = "https://github.com/JUDESTRAHM/fmcsa-carrier-check"
+
+[project.scripts]
+carrier-check = "fmcsa_carrier_check.cli:main"
+
+[tool.setuptools]
+packages = ["fmcsa_carrier_check"]
